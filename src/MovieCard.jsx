@@ -16,7 +16,7 @@ const MovieCard = ({ movie }) => {
             <h2>BoxOffice : {movie.boxOffice}</h2>
             </div>
             <div className="image-area">
-              <img src={movie.poster} alt="" />
+              <img src={movie.poster} alt={movie.title} />
             </div>
             </div>
         </>

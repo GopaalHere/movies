@@ -31,7 +31,7 @@
   object-fit: cover;
 }
 .moviesCard h1{
-  background-color: rgb(149, 213, 213);
+background-color: rgb(149, 213, 213);
 font-size: 19px;
 }
 
@@ -56,6 +56,9 @@ font-size: 19px;
 .moviePage image{
   border: 2px solid red;
 }
+.head{
+  margin: 20px;
+}
 
 .minDetails{
   display: flex;
@@ -65,12 +68,15 @@ font-size: 19px;
 .minDetails h2{
   margin: 10px;
   font-size: 15px;
+  color: rgb(84, 35, 35);
 }
 .recDetails h2{
    font-size: 17px;
+   color: rgb(7, 101, 7);
 }
 .majDetails h2{
   font-size: 19px;
+  color: rgb(16, 16, 72);
 }
 .plot p{
  font-size: 17px;

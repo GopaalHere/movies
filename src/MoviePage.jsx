@@ -27,7 +27,7 @@ const MoviePage = () => {
                 !loading ? < div className="moviePage" >
                     <div className="head">
                         <h1>{movie.title} ({movie.year})</h1>
-                        <img src={movie.poster} alt="The Godfather" />
+                        <img src={movie.poster} alt={movie.title} />
                     </div>
 
                     <div className="minDetails">
