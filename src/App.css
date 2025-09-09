@@ -1,0 +1,77 @@
+*{
+  background-color: rgb(220, 249, 249);
+}
+.moviesContainer{
+  display: flex;
+  flex-wrap: wrap;
+
+}
+.moviesCard{
+  margin: 10px;
+  padding: 10px;
+  width: 500px;
+  height: 290px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid black;
+  background-color: rgb(149, 213, 213);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.moviesCard:hover{
+  background-color: rgb(127, 197, 197);
+  width: 501px;
+  height: 291px;
+}
+.moviesCard img{
+  width: 150px;
+  height: 240px;
+  object-fit: cover;
+}
+.moviesCard h1{
+  background-color: rgb(149, 213, 213);
+font-size: 19px;
+}
+
+.text-area{
+  margin: 0px;
+  padding: 0px;
+  background-color: rgb(149, 213, 213);
+}
+.text-area h2{
+  margin: 8px;
+   font-size: 15px;
+   font-weight: 150;
+   background-color: rgb(149, 213, 213);
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+.moviePage{
+  margin: 0px;
+  text-align: center;
+  font-family: 'Trebuchet MS', 'Lucida Grande', Arial;
+}
+.moviePage image{
+  border: 2px solid red;
+}
+
+.minDetails{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.minDetails h2{
+  margin: 10px;
+  font-size: 15px;
+}
+.recDetails h2{
+   font-size: 17px;
+}
+.majDetails h2{
+  font-size: 19px;
+}
+.plot p{
+ font-size: 17px;
+}
